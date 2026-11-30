@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- [1360](https://github.com/genomic-medicine-sweden/nallo/pull/1360) - Added AnnotSB to `ANNOTATE_SVS`
+
 ### Changed
 
 - [#1359](https://github.com/genomic-medicine-sweden/nallo/pull/1359) - Updated version to 0.14.0dev
@@ -24,9 +26,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Module updates
 
-| Tool | Old version | New version |
-| ---- | ----------- | ----------- |
-|      |             |             |
+| Tool            | Old version | New version |
+| --------------- | ----------- | ----------- |
+| annotsv/annotsv |             | 3.5.10      |
 
 ## 0.13.0 - [2026-11-24]
 
